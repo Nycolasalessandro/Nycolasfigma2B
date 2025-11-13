@@ -1,0 +1,213 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Orbitron', sans-serif;
+  background-color: #0a0a0a;
+  color: #fff;
+  scroll-behavior: smooth;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background: rgba(0, 0, 0, 0.7);
+  position: fixed;
+  width: 100%;
+  z-index: 10;
+  backdrop-filter: blur(5px);
+}
+
+.logo {
+  color: #00bfff;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: #00bfff;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #ff6600;
+}
+
+/* Hero */
+.hero {
+  height: 100vh;
+  background: url('https://wallpapercave.com/wp/wp8112701.jpg') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero-content {
+  background: rgba(0, 0, 0, 0.7);
+  padding: 40px;
+  border-radius: 10px;
+}
+
+.hero h2 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  color: #00bfff;
+}
+
+.hero button {
+  background: #ff6600;
+  border: none;
+  padding: 12px 25px;
+  font-size: 1rem;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.hero button:hover {
+  background: #00bfff;
+}
+
+/* Loja */
+.loja {
+  padding: 100px 60px;
+  text-align: center;
+  background: #111;
+}
+
+.loja h2 {
+  color: #00bfff;
+  margin-bottom: 40px;
+}
+
+.itens-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.item-card {
+  background: #1a1a1a;
+  border-radius: 10px;
+  padding: 20px;
+  width: 250px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  box-shadow: 0 0 10px rgba(0, 191, 255, 0.3);
+}
+
+.item-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 15px #00bfff;
+}
+
+.item-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.item-card h3 {
+  margin-top: 15px;
+  color: #ff6600;
+}
+
+.item-card p {
+  color: #bbb;
+}
+
+.preco {
+  display: block;
+  margin: 10px 0;
+  color: #00bfff;
+  font-weight: bold;
+}
+
+.comprar-btn {
+  background: #00bfff;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+  width: 100%;
+}
+
+.comprar-btn:hover {
+  background: #ff6600;
+}
+
+/* Sobre */
+.sobre {
+  padding: 100px 60px;
+  text-align: center;
+  background: #0f0f0f;
+}
+
+.sobre p {
+  max-width: 700px;
+  margin: 20px auto;
+  color: #ccc;
+  line-height: 1.6;
+}
+
+/* Contato */
+.contato {
+  padding: 100px 60px;
+  text-align: center;
+  background: #111;
+}
+
+.contato form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin: 0 auto;
+  gap: 15px;
+}
+
+.contato input, .contato textarea {
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  background: #1a1a1a;
+  color: #fff;
+}
+
+.contato button {
+  background: #00bfff;
+  border: none;
+  padding: 10px;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.contato button:hover {
+  background: #ff6600;
+}
+
+/* Rodapé */
+footer {
+  background: #000;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
+  color: #888;
+}
